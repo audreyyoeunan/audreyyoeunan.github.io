@@ -8,6 +8,13 @@
     "email": "audreyyoeunan@gmail.com"
   },
   "links": [
+        {
+      "title": "Digital Clay • Gallery 224 • Ceramics Program, Office for the Arts at Harvard",
+      "url": "https://ofa.fas.harvard.edu/digital-clay-4",
+      "description": "Digital Clay • Gallery 224 • Ceramics Program, Office for the Arts at Harvard ",
+      "avatar": "./images/digital-clay.jpg",
+      "isActive": true
+    },
     {
       "title": "Shared Earth • RISD Museum",
       "url": "https://risdmuseum.org/exhibitions-events/events/shared-earth-contemporary-korean-artists-across-continents",
